@@ -1,4 +1,8 @@
 # Paxi
+
+> Forked from Paxi by YUNGNICKYOUNG (LGPLv3).
+> Modifications (C) 2025 murder_spagurder. Licensed under the same terms (LGPLv3).
+
 Minecraft mod for automatic global data & resource pack loading
 
 The first time you run Paxi, the `paxi` folder will be created in your Minecraft config directory.
